@@ -1,467 +1,470 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Raghav Magazine</title>
-    <meta name="author" content="Raghav Magazine">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>
-      body {
-        font-family: Georgia, 'Times New Roman', serif;
-        font-size: 16px;
-        color: #222;
-        background: #fff;
-      }
-      a { color: #1772d0; text-decoration: none; }
-      a:hover { color: #f09228; text-decoration: none; }
-      .name {
-        font-size: 32px;
-        text-align: center;
-      }
-      h2 {
-        font-size: 20px;
-        font-family: Georgia, serif;
-        border-bottom: 1px solid #ccc;
-        padding-bottom: 6px;
-      }
-      .papertitle {
-        font-weight: bold;
-      }
-      .highlight { font-weight: bold; }
-      .venue { font-style: italic; }
-      .badge {
-        color: #b00000;
-        font-weight: bold;
-      }
-      .pub-thumb, .exp-thumb {
-        width: 130px;
-        height: 90px;
-        border: 1px solid #ddd;
-        color: #888;
-        font-size: 12px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        background: #f7f7f5;
-      }
-      .colored-box {
-        text-align: center;
-        padding: 8px 4px;
-        font-weight: bold;
-      }
-      .colored-box h2 { border: none; margin: 0; font-size: 16px; }
-      table.row { width: 100%; border: 0; border-spacing: 0px 10px; border-collapse: separate; }
-    </style>
-  </head>
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raghav Magazine</title>
+  <meta name="description" content="Raghav Magazine — Robotics MSR student at Carnegie Mellon University">
+  <meta name="author" content="Raghav Magazine">
 
-          <!-- Header -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Raghav Magazine
-                </p>
-                <p>
-                  I'm a Master's student in <a href="https://www.ri.cmu.edu/">Robotics</a> at <a href="https://www.cmu.edu/">Carnegie Mellon University</a>.
-                  Before CMU, I spent close to two years as a Research Fellow at <a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a>, advised by Akshay Nambi, where I worked on agentic language models &mdash; training computer-use agents, improving tool-calling in LLMs, and building automated prompt optimization systems.
-                  I completed my B.Tech in Computer Science at <a href="https://iitdh.ac.in/">IIT Dharwad</a>.
-                  Along the way I've done research stints at Fujitsu Research, Nyun AI, IIT Kharagpur, the Indian Institute of Science, MITACS at Carleton University, and CMU's Robotics Institute.
-                </p>
-                <p>
-                  My research sits at the intersection of agentic AI, model efficiency, and interpretability &mdash; how language models plan, use tools, and can be made to explain themselves, whether that's a computer-use agent navigating a webpage or a vision model justifying a medical diagnosis.
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:youraddress@gmail.com">Email</a> &nbsp;/&nbsp;
-                  <a href="#">CV</a> &nbsp;/&nbsp;
-                  <a href="#">LinkedIn</a> &nbsp;/&nbsp;
-                  <a href="#">Google Scholar</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:37%;max-width:37%">
-                <div style="width:100%;aspect-ratio:1/1;border-radius:50%;background:#eee;display:flex;align-items:center;justify-content:center;font-size:14px;color:#888;text-align:center;">
-                  add your<br>photo here
-                </div>
-              </td>
-            </tr>
-          </tbody></table>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-          <!-- Research blurb -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Research</h2>
-                <p>
-                  I'm interested in agentic AI, large language models, computer-use agents, model efficiency, and interpretability. Most of my research is about making LLM-based agents more capable and more efficient, and about understanding and explaining the decisions models make. Some papers are <span class="highlight">highlighted</span>.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+  <!-- Styles -->
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
 
-          <!-- Publications -->
-          <table class="row"><tbody>
+<!-- Navigation -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-name" href="#about">Raghav Magazine</a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#">CV</a>
+    </div>
+  </div>
+</nav>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">CVPR<br>2026<br>Highlight</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, Laszlo Jeni, Min Xu
-                <br>
-                <span class="venue">CVPR</span>, 2026 &nbsp;<span class="badge">(Highlight)</span>
-                <p></p>
-                <p>A distribution-aligned, evidence-supported framework for explaining the decisions of vision models like CNNs, ViTs, and Swin Transformers in medical imaging and anomaly detection.</p>
-              </td>
-            </tr>
+<div class="container">
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">Microsoft<br>Tech Report</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Fara-7B: An Efficient Agentic Model for Computer Use</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">Microsoft Technical Report</span>
-                <p></p>
-                <p>An efficient agentic model for computer-use tasks, trained via supervised finetuning on Qwen multi-modal models to enable web navigation, file management, and productivity workflows.</p>
-              </td>
-            </tr>
+  <!-- ==================== About ==================== -->
+  <section id="about">
+    <div class="header-content">
+      <div class="header-text">
+        <h1>Raghav Magazine</h1>
+        <div class="bio">
+          <p>
+            I'm a Master's student in <a href="https://www.ri.cmu.edu/">Robotics</a> (MSR) at
+            <a href="https://www.cmu.edu/">Carnegie Mellon University</a>. I am a part of the <a href="https://www.cs.cmu.edu/~generative-intelligence-lab/">Generative Intelligence Lab</a>, where I am supervised by <a href="https://www.cs.cmu.edu/~junyanz/">Prof. Jun-Yan Zhu</a>.
+          </p>
+          <p>
+            Before CMU, I spent two years as a Research Fellow at
+            <a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a>, advised by
+            <a href="https://www.microsoft.com/en-us/research/people/akshayn/">Akshay Nambi</a>, where I worked on
+            training computer-use agents, improving tool-calling in LLMs and building automated prompt optimization
+            systems. I have also worked with <a href="https://cds.iisc.ac.in/faculty/venky/">Prof. Venkatesh Babu</a>
+            at <a href="https://iisc.ac.in/">IISc Bangalore</a> on generative models for image and video editing and
+            with <a href="https://xulabs.github.io/min-xu/">Prof. Min Xu</a> at
+            <a href="https://www.cmu.edu/">CMU</a> on interpretability in medical imaging and LLM reasoning.
+          </p>
+          <p>
+            I completed my B.Tech in Computer Science at <a href="https://iitdh.ac.in/">IIT Dharwad</a>. Along the way
+            I've done research stints at Fujitsu Research, Nyun AI, IIT Kharagpur and Carleton University as a part of
+            the <a href="https://www.mitacs.ca/">MITACS</a> program.
+          </p>
+        </div>
+        <div class="header-links">
+          <a href="mailto:rmagazin@andrew.cmu.edu">Email</a>
+          <a href="#">CV</a>
+          <a href="https://www.linkedin.com/in/raghav-magazine-993537201">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?hl=en&user=h6mcnrwAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a>
+        </div>
+      </div>
+      <div class="header-photo">
+        <img src="images/Photo.png" alt="Raghav Magazine">
+      </div>
+    </div>
+  </section>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">ICML 2026<br>Workshop</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">The Unembedding Bottleneck: A Mechanistic Analysis of Single-Digit Counting in LLMs</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">Mechanistic Interpretability Workshop, ICML</span>, 2026
-                <p></p>
-                <p>A mechanistic study of how the unembedding layer constrains single-digit counting behavior in large language models.</p>
-              </td>
-            </tr>
+  <!-- ==================== Research ==================== -->
+  <section id="research" class="section">
+    <div class="section-title">Research</div>
+    <p class="research-text">
+      I am broadly interested in generative computer vision and in developing models that learn structured
+      representations of the visual world. I am particularly interested in image, video generation and world models, where generative models can serve as both representations and simulators of dynamic environments. I am also interested in LLM agents which can interact with the real world and mechanistic interpretability, where I explore how models work and can be improved.
+    </p>
+  </section>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">AIWILD<br>ICLR 2026</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Scaling Agentic Capabilities, Not Context: Efficient Reinforcement Finetuning for Large Toolspaces</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">AIWILD Workshop, ICLR</span>, 2026
-                <p></p>
-                <p>An efficient reinforcement finetuning method that scales agentic tool-use capability without growing the context passed to the model.</p>
-              </td>
-            </tr>
+  <!-- ==================== Publications ==================== -->
+  <section id="publications" class="section">
+    <div class="section-title">Publications</div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">NeurIPS 2025<br>Workshop</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Agentic Reasoning and Tool Integration for LLMs via Reinforcement Learning</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">Workshop on Foundations of Reasoning in Language Models, NeurIPS</span>, 2025
-                <p></p>
-                <p>A reinforcement learning framework that improves tool-calling in Qwen and Phi models, with an average 20% improvement on math and function-calling benchmarks.</p>
-              </td>
-            </tr>
+    <div class="pub-tabs">
+      <div class="pub-tab-buttons">
+        <button class="active" data-target="pub-representative">Representative</button>
+        <button data-target="pub-all">All</button>
+      </div>
+      <div class="pub-note"><span class="eq-star">*</span> indicates equal contribution</div>
+    </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">EMNLP<br>2025</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Adaptive LLM Routing under Budget Constraints</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">EMNLP</span>, 2025
-                <p></p>
-                <p>A Multi-Armed Bandit LLM router across 11 models that reaches 93% of GPT-4's performance at 25% of the cost on RouterBench.</p>
-              </td>
-            </tr>
+    <!-- Representative -->
+    <div class="pub-pane active" id="pub-representative">
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">ACL<br>2025</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">PromptWizard: Task-Aware Prompt Optimization Framework</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">ACL</span>, 2025
-                <p></p>
-                <p>An automated, task-aware prompt optimization technique that outperforms prior SOTA methods by 5&ndash;10% at under 3% of the cost, open-sourced to 3,500+ GitHub stars.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf"><img src="images/medlime.png" alt="MedLIME"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf">MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations</a></div>
+          <div class="pub-authors"><span class="me">Raghav Magazine<span class="eq-star">*</span></span>, Xingjian Li<span class="eq-star">*</span>, Min Xu</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> CVPR 2026</span> &nbsp;<span class="award">Highlight</span></div>
+          <div class="pub-abstract">A distribution-aligned, evidence-supported framework for explaining the decisions of vision models like CNNs, ViTs, and Swin Transformers in medical imaging and anomaly detection.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">WACV<br>2025</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Attribute Diffusion: Diffusion Driven Diverse Attribute Editing</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">WACV</span>, 2025
-                <p></p>
-                <p>A diffusion-based method for fine-grained, diverse attribute editing of images.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://openreview.net/pdf?id=q15ykqyqvJ"><img src="images/LLMCount.png" alt="LLMCount"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://openreview.net/pdf?id=q15ykqyqvJ">The Unembedding Bottleneck: A Mechanistic Analysis of Single-Digit Counting in LLMs</a></div>
+          <div class="pub-authors">Satwik Sunnam, <span class="me">Raghav Magazine</span>, Vatsalya Singh, Lavanya Kotha, Xingjian Li, Min Xu</div>
+          <div class="pub-venue">
+            <span class="venue-badge"><span class="badge-spark">✦</span> NeurIPS 2026</span>
+            <span class="venue-line"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> Mechanistic Interpretability Workshop, ICML 2026</span></span>
+          </div>
+          <div class="pub-abstract">A mechanistic study of how the unembedding layer constrains single-digit counting behavior in large language models.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">IJCAI<br>2024</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Faster and Lighter LLMs: A Survey on Current Challenges and Way Forward</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">IJCAI</span>, 2024
-                <p></p>
-                <p>A survey evaluating ~15 LLM compression techniques, including pruning and quantization, across compute architectures.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/pdf/2511.19663"><img src="images/fara.jpg" alt="Fara-7B"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/pdf/2511.19663">Fara-7B: An Efficient Agentic Model for Computer Use</a></div>
+          <div class="pub-authors">Ahmed Awadallah, Yash Lara, <span class="me">Raghav Magazine</span>, Hussein Mozannar, Akshay Nambi, Yash Pandya, Aravind Rajeswaran, Corby Rosset, Alexey Taymanov, Vibhav Vineet, Spencer Whitehead, Andrew Zhao</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> Microsoft Technical Report</span></div>
+          <div class="pub-abstract">An efficient agentic model for computer-use tasks, trained via supervised finetuning on Qwen multi-modal models to enable web navigation, file management, and productivity workflows.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">CVPR 2023<br>Workshop</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">We Never Go Out of Style: Motion Disentanglement by Subspace Decomposition of Latent Space</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">AI for Content Creation Workshop, CVPR</span>, 2023
-                <p></p>
-                <p>A GAN-based pipeline for video reenactment and motion decomposition, outperforming Latent Image Animator by 20% lower LPIPS.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf"><img src="images/promptwizard.png" alt="PromptWizard"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf">PromptWizard: Task-Aware Prompt Optimization Framework</a></div>
+          <div class="pub-authors">Eshaan Agarwal, <span class="me">Raghav Magazine</span>, Joykirat Singh, Vivek Dani, Tanuja Ganu, Akshay Nambi</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> ACL 2025</span></div>
+          <div class="pub-abstract">An automated, task-aware prompt optimization technique that outperforms prior SOTA methods by 5&ndash;10% at under 3% of the cost, open-sourced to 3,500+ GitHub stars.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">NeurIPS 2023<br>Workshop</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Exploring Attribute Variations in Style-based GANs using Diffusion Models</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">Workshop on Diffusion Models, NeurIPS</span>, 2023
-                <p></p>
-                <p>Using diffusion models to perform high-fidelity, diverse, and disentangled attribute editing on top of StyleGAN latent spaces.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf"><img src="images/llmrouting.jpg" alt="Adaptive LLM Routing"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf">Adaptive LLM Routing under Budget Constraints</a></div>
+          <div class="pub-authors">Pranoy Panda<span class="eq-star">*</span>, <span class="me">Raghav Magazine<span class="eq-star">*</span></span>, Chaitanya Devaguptapu, Sho Takemori, Vishal Sharma</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> EMNLP 2025</span></div>
+          <div class="pub-abstract">A Multi-Armed Bandit LLM router across 11 models that reaches 93% of GPT-4's performance at 25% of the cost on RouterBench.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="pub-thumb">SPECOM<br>2022</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="#"><span class="papertitle">Fake Speech Detection using Modulation Spectrogram</span></a>
-                <br>
-                <strong>Raghav Magazine</strong>, et al.
-                <br>
-                <span class="venue">24th International Conference on Speech and Computer (SPECOM)</span>, 2022
-                <p></p>
-                <p>A study on detecting AI-generated speech using spectrogram and modulation-spectrogram features with a ResNet-34 classifier.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf"><img src="images/attributediffusion.jpg" alt="Attribute Diffusion"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf">Attribute Diffusion: Diffusion Driven Diverse Attribute Editing</a></div>
+          <div class="pub-authors">Rishubh Parihar, Prasanna Balaji, <span class="me">Raghav Magazine</span>, Sarthak Vora, Varun Jampani, R Venkatesh Babu</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> WACV 2025</span></div>
+          <div class="pub-abstract">A diffusion-based method for fine-grained, diverse attribute editing of images.</div>
+        </div>
+      </div>
 
-          </tbody></table>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/abs/2306.00559"><img src="images/motion-decomposition.jpg" alt="CVPR 2023 Workshop"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/abs/2306.00559">We Never Go Out of Style: Motion Disentanglement by Subspace Decomposition of Latent Space</a></div>
+          <div class="pub-authors">Rishubh Parihar, <span class="me">Raghav Magazine</span>, Piyush Tiwari, R Venkatesh Babu</div>
+          <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> AI for Content Creation Workshop, CVPR 2023</span></div>
+          <div class="pub-abstract">A GAN-based pipeline for video reenactment and motion decomposition, outperforming Latent Image Animator by 20% lower LPIPS.</div>
+        </div>
+      </div>
 
-          <!-- Experience -->
-          <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr><td><h2>Experience</h2></td></tr>
-          </tbody></table>
-          <table class="row"><tbody>
+    </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">Microsoft<br>Research</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Research Fellow</span> &mdash; advised by Akshay Nambi
-                <br>
-                <span class="venue">Aug 2024 &ndash; Jun 2026</span>
-                <p></p>
-                <p>Trained Qwen-based computer-use agents via supervised finetuning, lifting task completion by ~15% over the base model on WebArena, WebVoyager, and OnlineMind2Web. Built a training framework improving tool-calling in Qwen and Phi models by ~20% on math and function-calling benchmarks (NeurIPS 2025 workshop). Developed an automated prompt-optimization method beating prior SOTA by 5&ndash;10% at under 3% of the cost, open-sourced to 3,500+ GitHub stars (ACL 2025).</p>
-              </td>
-            </tr>
+    <!-- All -->
+    <div class="pub-pane" id="pub-all">
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">Fujitsu<br>Research</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Research Intern</span>
-                <br>
-                <span class="venue">May 2024 &ndash; Aug 2024</span>
-                <p></p>
-                <p>Built a Multi-Armed Bandit LLM router across 11 models (GPT-4, Claude, Llama-70B, Mistral-7B, and others), reaching 93% of GPT-4's performance at 25% of the cost on RouterBench (EMNLP 2025).</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf"><img src="images/medlime.png" alt="MedLIME"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf">MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations</a></div>
+          <div class="pub-authors"><span class="me">Raghav Magazine</span>, Xingjian Li, Min Xu</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> CVPR 2026</span> &nbsp;<span class="award">Highlight</span></div>
+          <div class="pub-abstract">A distribution-aligned, evidence-supported framework for explaining the decisions of vision models like CNNs, ViTs, and Swin Transformers in medical imaging and anomaly detection.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">Nyun AI</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Research Intern</span>
-                <br>
-                <span class="venue">Dec 2023 &ndash; Apr 2024</span>
-                <p></p>
-                <p>Developed memory-efficient training methods for CNNs and ViTs, and benchmarked ~15 compression techniques across compute architectures (IJCAI 2024).</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/pdf/2511.19663"><img src="images/fara.jpg" alt="Fara-7B"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/pdf/2511.19663">Fara-7B: An Efficient Agentic Model for Computer Use</a></div>
+          <div class="pub-authors">Ahmed Awadallah, Yash Lara, <span class="me">Raghav Magazine</span>, Hussein Mozannar, Akshay Nambi, Yash Pandya, Aravind Rajeswaran, Corby Rosset, Alexey Taymanov, Vibhav Vineet, Spencer Whitehead, Andrew Zhao</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> Microsoft Technical Report</span></div>
+          <div class="pub-abstract">An efficient agentic model for computer-use tasks, trained via supervised finetuning on Qwen multi-modal models to enable web navigation, file management, and productivity workflows.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">Carnegie Mellon<br>University</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Research Intern</span> &mdash; advised by Laszlo Jeni and Min Xu
-                <br>
-                <span class="venue">Aug 2023 &ndash; Nov 2023</span>
-                <p></p>
-                <p>Developed a technique for explaining CNN, ViT, and Swin Transformer decisions in medical imaging, later accepted as a Highlight at CVPR 2026. Worked on face detection and 2D keypoint alignment, building a CNN-based Supervised Descent Method.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://openreview.net/pdf?id=q15ykqyqvJ"><img src="images/LLMCount.png" alt="LLMCount"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://openreview.net/pdf?id=q15ykqyqvJ">The Unembedding Bottleneck: A Mechanistic Analysis of Single-Digit Counting in LLMs</a></div>
+          <div class="pub-authors">Satwik Sunnam, <span class="me">Raghav Magazine</span>, Vatsalya Singh, Lavanya Kotha, Xingjian Li, Min Xu</div>
+          <div class="pub-venue">
+            <span class="venue-badge"><span class="badge-spark">✦</span> NeurIPS 2026</span>
+            <span class="venue-line"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> Mechanistic Interpretability Workshop, ICML 2026</span></span>
+          </div>
+          <div class="pub-abstract">A mechanistic study of how the unembedding layer constrains single-digit counting behavior in large language models.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">MITACS,<br>Carleton University</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Research Intern</span> &mdash; advised by Oliver Van Kaick
-                <br>
-                <span class="venue">May 2023 &ndash; Aug 2023</span>
-                <p></p>
-                <p>Built a GraphRNN-based generative model for synthesizing realistic city maps from node and edge structure, with an end-to-end pipeline from real-world sourcing to synthesis.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/pdf/2603.06713"><img src="images/atlas.png" alt="Atlas"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/pdf/2603.06713">Scaling Agentic Capabilities, Not Context: Efficient Reinforcement Finetuning for Large Toolspaces</a></div>
+          <div class="pub-authors">Karan Gupta, Pranav Vajreshwari, Yash Pandya, <span class="me">Raghav Magazine</span>, Akshay Nambi, Ahmed Awadallah</div>
+          <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> AIWILD Workshop, ICLR 2026</span></div>
+          <div class="pub-abstract">An efficient reinforcement finetuning method that scales agentic tool-use capability without growing the context passed to the model.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">Indian Institute<br>of Science</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Research Intern</span> &mdash; advised by Venkatesh Babu Radhakrishnan
-                <br>
-                <span class="venue">Aug 2022 &ndash; Dec 2023</span>
-                <p></p>
-                <p>Built GAN-based pipelines for video reenactment and motion decomposition (CVPR 2023 workshop). Used StyleGAN and diffusion models for fine-grained facial editing, with later work accepted at WACV 2025.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://dl.acm.org/doi/pdf/10.1145/3832783.3834477"><img src="images/eraco.png" alt="eRACO"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3832783.3834477">eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization</a></div>
+          <div class="pub-authors">Drishti Goel, <span class="me">Raghav Magazine</span>, Supriyo Ghosh, Akshay Nambi, Prathamesh Deshpande, Xuchao Zhang, Chetan Bansal, Saravan Rajmohan</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> ASE (Industry Track) 2026</span></div>
+          <div class="pub-abstract">An efficient automated framework which utilizes prompt optimization to improve LLMs on root cause analysis tasks hence reducing the need for manual intervention.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">IIT<br>Kharagpur</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Deep Learning Intern</span>
-                <br>
-                <span class="venue">May 2022 &ndash; Aug 2022</span>
-                <p></p>
-                <p>Fine-tuned ResNet architectures for dermatological image classification, reaching 85%+ accuracy, and integrated the model into an end-to-end web platform.</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/pdf/2505.01441"><img src="images/artist.jpg" alt="Agentic Reasoning"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/pdf/2505.01441">Agentic Reasoning and Tool Integration for LLMs via Reinforcement Learning</a></div>
+          <div class="pub-authors">Joykirat Singh, <span class="me">Raghav Magazine</span>, Yash Pandya, Akshay Nambi</div>
+          <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> Workshop on Foundations of Reasoning in Language Models, NeurIPS 2025</span></div>
+          <div class="pub-abstract">A reinforcement learning framework that improves tool-calling in Qwen and Phi models, with an average 20% improvement on math and function-calling benchmarks.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">IIT<br>Dharwad</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Summer Research Intern</span> &mdash; advised by Mahadeva Prasanna
-                <br>
-                <span class="venue">Apr 2022 &ndash; Jun 2022</span>
-                <p></p>
-                <p>Studied AI-generated speech detection using spectrogram and modulation-spectrogram features with ResNet-34 (SPECOM 2022).</p>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf"><img src="images/llmrouting.jpg" alt="Adaptive LLM Routing"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf">Adaptive LLM Routing under Budget Constraints</a></div>
+          <div class="pub-authors">Pranoy Panda<span class="eq-star">*</span>, <span class="me">Raghav Magazine<span class="eq-star">*</span></span>, Chaitanya Devaguptapu, Sho Takemori, Vishal Sharma</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> EMNLP 2025</span></div>
+          <div class="pub-abstract">A Multi-Armed Bandit LLM router across 11 models that reaches 93% of GPT-4's performance at 25% of the cost on RouterBench.</div>
+        </div>
+      </div>
 
-          </tbody></table>
+      <div class="pub">
+        <div class="pub-media"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf"><img src="images/promptwizard.png" alt="PromptWizard"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf">PromptWizard: Task-Aware Prompt Optimization Framework</a></div>
+          <div class="pub-authors">Eshaan Agarwal, <span class="me">Raghav Magazine</span>, Joykirat Singh, Vivek Dani, Tanuja Ganu, Akshay Nambi</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> ACL 2025</span></div>
+          <div class="pub-abstract">An automated, task-aware prompt optimization technique that outperforms prior SOTA methods by 5&ndash;10% at under 3% of the cost, open-sourced to 3,500+ GitHub stars.</div>
+        </div>
+      </div>
 
-          <!-- Education -->
-          <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr><td><h2>Education</h2></td></tr>
-          </tbody></table>
-          <table class="row"><tbody>
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">CMU</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">Master of Science in Robotics</span>, Carnegie Mellon University
-                <br>
-                <span class="venue">2026 &ndash; Present</span> &middot; Pittsburgh, USA
-              </td>
-            </tr>
-            <tr>
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="exp-thumb">IIT<br>Dharwad</div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <span class="papertitle">B.Tech in Computer Science and Engineering</span>, Indian Institute of Technology, Dharwad
-                <br>
-                <span class="venue">2020 &ndash; 2024</span> &middot; Karnataka, India
-              </td>
-            </tr>
-          </tbody></table>
+      <div class="pub">
+        <div class="pub-media"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf"><img src="images/attributediffusion.jpg" alt="Attribute Diffusion"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf">Attribute Diffusion: Diffusion Driven Diverse Attribute Editing</a></div>
+          <div class="pub-authors">Rishubh Parihar, Prasanna Balaji, <span class="me">Raghav Magazine</span>, Sarthak Vora, Varun Jampani, R Venkatesh Babu</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> WACV 2025</span></div>
+          <div class="pub-abstract">A diffusion-based method for fine-grained, diverse attribute editing of images.</div>
+        </div>
+      </div>
 
-          <!-- Miscellanea -->
-          <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr><td><h2>Miscellanea</h2></td></tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/abs/2402.01799"><img src="images/nyunllm.png" alt="Faster and Lighter LLMs"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/abs/2402.01799">Faster and Lighter LLMs: A Survey on Current Challenges and Way Forward</a></div>
+          <div class="pub-authors">Arnav Chavan, <span class="me">Raghav Magazine</span>, Shubham Kushwaha, Mérouane Debbah, Deepak Gupta</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> IJCAI 2024</span></div>
+          <div class="pub-abstract">A survey evaluating ~15 LLM compression techniques, including pruning and quantization, across compute architectures.</div>
+        </div>
+      </div>
 
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-                <div class="colored-box" style="background-color: #fcb97d;">
-                  <h2>Contact</h2>
-                </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="mailto:youraddress@gmail.com">Email</a><br>
-                <a href="tel:+16693490649">669-349-0649</a><br>
-                <a href="#">LinkedIn</a><br>
-                <a href="#">Google Scholar</a>
-              </td>
-            </tr>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/abs/2306.00559"><img src="images/motion-decomposition.jpg" alt="CVPR 2023 Workshop"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/abs/2306.00559">We Never Go Out of Style: Motion Disentanglement by Subspace Decomposition of Latent Space</a></div>
+          <div class="pub-authors">Rishubh Parihar, <span class="me">Raghav Magazine</span>, Piyush Tiwari, R Venkatesh Babu</div>
+          <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> AI for Content Creation Workshop, CVPR 2023</span></div>
+          <div class="pub-abstract">A GAN-based pipeline for video reenactment and motion decomposition.</div>
+        </div>
+      </div>
 
-          </tbody></table>
+      <div class="pub">
+        <div class="pub-media"><a href="https://arxiv.org/abs/2311.16052"><img src="images/attribute_nips.png" alt="Diffusion-based Attribute Editing"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://arxiv.org/abs/2311.16052">Exploring Attribute Variations in Style-based GANs using Diffusion Models</a></div>
+          <div class="pub-authors">Rishubh Parihar, Prasanna Balaji, <span class="me">Raghav Magazine</span>, Sarthak Vora, Tejan Karmali, Varun Jampani, R Venkatesh Babu</div>
+          <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> Workshop on Diffusion Models, NeurIPS 2023</span></div>
+          <div class="pub-abstract">Using diffusion models to perform high-fidelity, diverse, and disentangled attribute editing on top of StyleGAN latent spaces.</div>
+        </div>
+      </div>
 
-          <!-- Footer -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  Replace the placeholder email, phone, LinkedIn, Google Scholar, and paper links above with your own. Add a photo where the circle placeholder is.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
+      <div class="pub">
+        <div class="pub-media"><a href="https://link.springer.com/chapter/10.1007/978-3-031-20980-2_39"><img src="images/modspec.png" alt="Fake Speech Detection"></a></div>
+        <div class="pub-details">
+          <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-20980-2_39">Fake Speech Detection using Modulation Spectrogram</a></div>
+          <div class="pub-authors"><span class="me">Raghav Magazine</span>, Ayush Agarwal, Anand Hedge, SR Mahadeva Prasanna</div>
+          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> 24th International Conference on Speech and Computer (SPECOM) 2022</span></div>
+          <div class="pub-abstract">A study on detecting AI-generated speech using spectrogram and modulation-spectrogram features with a ResNet-34 classifier.</div>
+        </div>
+      </div>
 
-        </td>
-      </tr>
-    </tbody></table>
-  </body>
+    </div>
+  </section>
+
+  <!-- ==================== Experience ==================== -->
+  <section id="experience" class="section">
+    <div class="section-title">Experience</div>
+    <div class="exp-grid">
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/ri.png" alt="CMU Robotics Institute"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://www.cmu.edu/">Carnegie Mellon University</a></div>
+          <div class="exp-role">Graduate Research Assistant &mdash; advised by Jun-Yan Zhu</div>
+          <div class="exp-period">Sep 2026 &ndash; Present</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/msr.jpg" alt="Microsoft Research"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://www.microsoft.com/en-us/research/">Microsoft Research</a></div>
+          <div class="exp-role">Research Fellow &mdash; advised by Akshay Nambi</div>
+          <div class="exp-period">Aug 2024 &ndash; Jun 2026</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/fujitsu.jpg" alt="Fujitsu Research"></div>
+        <div class="exp-info">
+          <div class="exp-company">Fujitsu Research</div>
+          <div class="exp-role">Research Intern</div>
+          <div class="exp-period">May 2024 &ndash; Aug 2024</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/cmu_wordmark.png" alt="Carnegie Mellon University"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://www.cmu.edu/">Carnegie Mellon University</a></div>
+          <div class="exp-role">Research Intern &mdash; advised by Laszlo Jeni and Min Xu</div>
+          <div class="exp-period">Aug 2023 &ndash; Nov 2023</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/carleton.png" alt="Carleton University"></div>
+        <div class="exp-info">
+          <div class="exp-company">Carleton University</div>
+          <div class="exp-role">Research Intern &mdash; advised by Oliver Van Kaick</div>
+          <div class="exp-period">May 2023 &ndash; Aug 2023</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/iisc_cropped.png" alt="Indian Institute of Science"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://iisc.ac.in/">Indian Institute of Science</a></div>
+          <div class="exp-role">Research Intern &mdash; advised by Venkatesh Babu Radhakrishnan</div>
+          <div class="exp-period">Aug 2022 &ndash; Dec 2023</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/iitkgp.png" alt="IIT Kharagpur"></div>
+        <div class="exp-info">
+          <div class="exp-company">IIT Kharagpur</div>
+          <div class="exp-role">Deep Learning Intern</div>
+          <div class="exp-period">May 2022 &ndash; Aug 2022</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/iitdh.png" alt="IIT Dharwad"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://iitdh.ac.in/">IIT Dharwad</a></div>
+          <div class="exp-role">Summer Research Intern &mdash; advised by Mahadeva Prasanna</div>
+          <div class="exp-period">Apr 2022 &ndash; Jun 2022</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== Education ==================== -->
+  <section id="education" class="section">
+    <div class="section-title">Education</div>
+    <div class="exp-grid">
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/cmu_wordmark.png" alt="Carnegie Mellon University"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://www.cmu.edu/">Carnegie Mellon University</a></div>
+          <div class="exp-role">Master of Science in Robotics</div>
+          <div class="exp-period">2026 &ndash; Present &middot; Pittsburgh, USA</div>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-logo"><img src="images/iitdh.png" alt="IIT Dharwad"></div>
+        <div class="exp-info">
+          <div class="exp-company"><a href="https://iitdh.ac.in/">IIT Dharwad</a></div>
+          <div class="exp-role">B.Tech in Computer Science and Engineering</div>
+          <div class="exp-period">2020 &ndash; 2024 &middot; Karnataka, India</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; Raghav Magazine</p>
+  </footer>
+
+</div>
+
+<script>
+  // Mobile nav toggle
+  function toggleNav() {
+    document.querySelector('.nav-links').classList.toggle('open');
+  }
+
+  // Publication tabs
+  document.querySelectorAll('.pub-tab-buttons button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.pub-tab-buttons button').forEach(function (b) { b.classList.remove('active'); });
+      document.querySelectorAll('.pub-pane').forEach(function (p) { p.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.target).classList.add('active');
+    });
+  });
+
+  // Highlight active nav link based on scroll position
+  (function () {
+    var sections = document.querySelectorAll('section[id]');
+    var navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+    function updateActiveNav() {
+      var scrollPos = window.scrollY + 80;
+      var active = null;
+      sections.forEach(function (s) { if (scrollPos >= s.offsetTop) active = s.id; });
+      navLinks.forEach(function (link) {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + active);
+      });
+    }
+    window.addEventListener('scroll', updateActiveNav);
+    updateActiveNav();
+  })();
+
+  // Close mobile menu after picking a link
+  document.querySelectorAll('.nav-links a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelector('.nav-links').classList.remove('open');
+    });
+  });
+</script>
+
+</body>
 </html>
