@@ -13,7 +13,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="stylesheet.css?v=4">
+  <link rel="stylesheet" href="stylesheet.css?v=5">
 </head>
 <body>
 
@@ -89,94 +89,18 @@
 
     <div class="pub-tabs">
       <div class="pub-tab-buttons">
-        <button class="active" data-target="pub-representative">Representative</button>
-        <button data-target="pub-all">All</button>
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="generative">Generative Computer Vision</button>
+        <button data-filter="agentic">Agentic Reasoning</button>
+        <button data-filter="misc">Miscellaneous</button>
+        <button data-filter="interpretability">Interpretability</button>
       </div>
       <div class="pub-note"><span class="eq-star">*</span> indicates equal contribution</div>
     </div>
 
-    <!-- Representative -->
-    <div class="pub-pane active" id="pub-representative">
+    <div class="pub-list">
 
-      <div class="pub">
-        <div class="pub-media"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf"><img src="images/medlime.png" alt="MedLIME"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf">MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations</a></div>
-          <div class="pub-authors"><span class="me">Raghav Magazine<span class="eq-star">*</span></span>, Xingjian Li<span class="eq-star">*</span>, Min Xu</div>
-          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> CVPR 2026</span> &nbsp;<span class="award">Highlight</span></div>
-          <div class="pub-abstract">A distribution-aligned, evidence-supported framework for explaining the decisions of vision models like CNNs, ViTs, and Swin Transformers in medical imaging and anomaly detection.</div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-media"><a href="https://openreview.net/pdf?id=q15ykqyqvJ"><img src="images/LLMCount.png" alt="LLMCount"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://openreview.net/pdf?id=q15ykqyqvJ">The Unembedding Bottleneck: A Mechanistic Analysis of Single-Digit Counting in LLMs</a></div>
-          <div class="pub-authors">Satwik Sunnam, <span class="me">Raghav Magazine</span>, Vatsalya Singh, Lavanya Kotha, Xingjian Li, Min Xu</div>
-          <div class="pub-venue">
-            <span class="venue-badge"><span class="badge-spark">✦</span> NeurIPS 2026</span>
-            <span class="venue-line"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> Mechanistic Interpretability Workshop, ICML 2026</span></span>
-          </div>
-          <div class="pub-abstract">A mechanistic study of how the unembedding layer constrains single-digit counting behavior in large language models.</div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-media"><a href="https://arxiv.org/pdf/2511.19663"><img src="images/fara.jpg" alt="Fara-7B"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://arxiv.org/pdf/2511.19663">Fara-7B: An Efficient Agentic Model for Computer Use</a></div>
-          <div class="pub-authors">Ahmed Awadallah, Yash Lara, <span class="me">Raghav Magazine</span>, Hussein Mozannar, Akshay Nambi, Yash Pandya, Aravind Rajeswaran, Corby Rosset, Alexey Taymanov, Vibhav Vineet, Spencer Whitehead, Andrew Zhao</div>
-          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> Microsoft Technical Report</span></div>
-          <div class="pub-abstract">An efficient agentic model for computer-use tasks, trained via supervised finetuning on Qwen multi-modal models to enable web navigation, file management, and productivity workflows.</div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-media"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf"><img src="images/promptwizard.png" alt="PromptWizard"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf">PromptWizard: Task-Aware Prompt Optimization Framework</a></div>
-          <div class="pub-authors">Eshaan Agarwal, <span class="me">Raghav Magazine</span>, Joykirat Singh, Vivek Dani, Tanuja Ganu, Akshay Nambi</div>
-          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> ACL 2025</span></div>
-          <div class="pub-abstract">An automated, task-aware prompt optimization technique that outperforms prior SOTA methods by 5&ndash;10% at under 3% of the cost, open-sourced to 3,500+ GitHub stars.</div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-media"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf"><img src="images/llmrouting.jpg" alt="Adaptive LLM Routing"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf">Adaptive LLM Routing under Budget Constraints</a></div>
-          <div class="pub-authors">Pranoy Panda<span class="eq-star">*</span>, <span class="me">Raghav Magazine<span class="eq-star">*</span></span>, Chaitanya Devaguptapu, Sho Takemori, Vishal Sharma</div>
-          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> EMNLP 2025</span></div>
-          <div class="pub-abstract">A Multi-Armed Bandit LLM router across 11 models that reaches 93% of GPT-4's performance at 25% of the cost on RouterBench.</div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-media"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf"><img src="images/attributediffusion.jpg" alt="Attribute Diffusion"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf">Attribute Diffusion: Diffusion Driven Diverse Attribute Editing</a></div>
-          <div class="pub-authors">Rishubh Parihar, Prasanna Balaji, <span class="me">Raghav Magazine</span>, Sarthak Vora, Varun Jampani, R Venkatesh Babu</div>
-          <div class="pub-venue"><span class="venue-badge"><span class="badge-spark">✦</span> WACV 2025</span></div>
-          <div class="pub-abstract">A diffusion-based method for fine-grained, diverse attribute editing of images.</div>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-media"><a href="https://arxiv.org/abs/2306.00559"><img src="images/motion-decomposition.jpg" alt="CVPR 2023 Workshop"></a></div>
-        <div class="pub-details">
-          <div class="pub-title"><a href="https://arxiv.org/abs/2306.00559">We Never Go Out of Style: Motion Disentanglement by Subspace Decomposition of Latent Space</a></div>
-          <div class="pub-authors">Rishubh Parihar, <span class="me">Raghav Magazine</span>, Piyush Tiwari, R Venkatesh Babu</div>
-          <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> AI for Content Creation Workshop, CVPR 2023</span></div>
-          <div class="pub-abstract">A GAN-based pipeline for video reenactment and motion decomposition, outperforming Latent Image Animator by 20% lower LPIPS.</div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- All -->
-    <div class="pub-pane" id="pub-all">
-
-      <div class="pub">
+      <div class="pub" data-cat="interpretability">
         <div class="pub-media"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf"><img src="images/medlime.png" alt="MedLIME"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.pdf">MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations</a></div>
@@ -186,7 +110,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="agentic">
         <div class="pub-media"><a href="https://arxiv.org/pdf/2511.19663"><img src="images/fara.jpg" alt="Fara-7B"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://arxiv.org/pdf/2511.19663">Fara-7B: An Efficient Agentic Model for Computer Use</a></div>
@@ -196,7 +120,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="interpretability">
         <div class="pub-media"><a href="https://openreview.net/pdf?id=q15ykqyqvJ"><img src="images/LLMCount.png" alt="LLMCount"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://openreview.net/pdf?id=q15ykqyqvJ">The Unembedding Bottleneck: A Mechanistic Analysis of Single-Digit Counting in LLMs</a></div>
@@ -209,7 +133,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="agentic">
         <div class="pub-media"><a href="https://arxiv.org/pdf/2603.06713"><img src="images/atlas.png" alt="Atlas"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://arxiv.org/pdf/2603.06713">Scaling Agentic Capabilities, Not Context: Efficient Reinforcement Finetuning for Large Toolspaces</a></div>
@@ -219,7 +143,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="agentic">
         <div class="pub-media"><a href="https://dl.acm.org/doi/pdf/10.1145/3832783.3834477"><img src="images/eraco.png" alt="eRACO"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://dl.acm.org/doi/pdf/10.1145/3832783.3834477">eARCO: Efficient Automated Root Cause Analysis with Prompt Optimization</a></div>
@@ -229,7 +153,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="agentic">
         <div class="pub-media"><a href="https://arxiv.org/pdf/2505.01441"><img src="images/artist.jpg" alt="Agentic Reasoning"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://arxiv.org/pdf/2505.01441">Agentic Reasoning and Tool Integration for LLMs via Reinforcement Learning</a></div>
@@ -239,7 +163,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="misc">
         <div class="pub-media"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf"><img src="images/llmrouting.jpg" alt="Adaptive LLM Routing"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://aclanthology.org/2025.findings-emnlp.1301.pdf">Adaptive LLM Routing under Budget Constraints</a></div>
@@ -249,7 +173,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="agentic">
         <div class="pub-media"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf"><img src="images/promptwizard.png" alt="PromptWizard"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://aclanthology.org/2025.findings-acl.1025.pdf">PromptWizard: Task-Aware Prompt Optimization Framework</a></div>
@@ -259,7 +183,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="generative">
         <div class="pub-media"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf"><img src="images/attributediffusion.jpg" alt="Attribute Diffusion"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://openaccess.thecvf.com/content/WACV2025/papers/Parihar_Attribute_Diffusion_Diffusion_Driven_Diverse_Attribute_Editing_WACV_2025_paper.pdf">Attribute Diffusion: Diffusion Driven Diverse Attribute Editing</a></div>
@@ -269,7 +193,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="misc">
         <div class="pub-media"><a href="https://arxiv.org/abs/2402.01799"><img src="images/nyunllm.png" alt="Faster and Lighter LLMs"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://arxiv.org/abs/2402.01799">Faster and Lighter LLMs: A Survey on Current Challenges and Way Forward</a></div>
@@ -279,17 +203,17 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="generative">
         <div class="pub-media"><a href="https://arxiv.org/abs/2306.00559"><img src="images/motion-decomposition.jpg" alt="CVPR 2023 Workshop"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://arxiv.org/abs/2306.00559">We Never Go Out of Style: Motion Disentanglement by Subspace Decomposition of Latent Space</a></div>
           <div class="pub-authors">Rishubh Parihar, <span class="me">Raghav Magazine</span>, Piyush Tiwari, R Venkatesh Babu</div>
           <div class="pub-venue"><span class="venue-badge venue-badge--muted"><span class="badge-spark">✦</span> AI for Content Creation Workshop, CVPR 2023</span></div>
-          <div class="pub-abstract">A GAN-based pipeline for video reenactment and motion decomposition.</div>
+          <div class="pub-abstract">A GAN-based pipeline for video reenactment and motion decomposition, outperforming Latent Image Animator by 20% lower LPIPS.</div>
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="generative">
         <div class="pub-media"><a href="https://arxiv.org/abs/2311.16052"><img src="images/attribute_nips.png" alt="Diffusion-based Attribute Editing"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://arxiv.org/abs/2311.16052">Exploring Attribute Variations in Style-based GANs using Diffusion Models</a></div>
@@ -299,7 +223,7 @@
         </div>
       </div>
 
-      <div class="pub">
+      <div class="pub" data-cat="misc">
         <div class="pub-media"><a href="https://link.springer.com/chapter/10.1007/978-3-031-20980-2_39"><img src="images/modspec.png" alt="Fake Speech Detection"></a></div>
         <div class="pub-details">
           <div class="pub-title"><a href="https://link.springer.com/chapter/10.1007/978-3-031-20980-2_39">Fake Speech Detection using Modulation Spectrogram</a></div>
@@ -430,13 +354,14 @@
     document.querySelector('.nav-links').classList.toggle('open');
   }
 
-  // Publication tabs
+  // Publication topic filter
   document.querySelectorAll('.pub-tab-buttons button').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      document.querySelectorAll('.pub-tab-buttons button').forEach(function (b) { b.classList.remove('active'); });
-      document.querySelectorAll('.pub-pane').forEach(function (p) { p.classList.remove('active'); });
-      btn.classList.add('active');
-      document.getElementById(btn.dataset.target).classList.add('active');
+      var f = btn.dataset.filter;
+      document.querySelectorAll('.pub-tab-buttons button').forEach(function (b) { b.classList.toggle('active', b === btn); });
+      document.querySelectorAll('.pub-list .pub').forEach(function (card) {
+        card.hidden = !(f === 'all' || card.dataset.cat === f);
+      });
     });
   });
 

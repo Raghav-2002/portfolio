@@ -807,11 +807,9 @@ footer a:hover { color: var(--text); }
   color: var(--text-muted);
 }
 
-.pub-pane { display: none; }
-.pub-pane.active {
-  display: block;
-  animation: fadeIn 0.35s ease forwards;
-}
+.pub-tab-buttons { flex-wrap: wrap; }
+.pub-list .pub:not([hidden]) { animation: fadeIn 0.35s ease; }
+.pub-list .pub[hidden] { display: none; }
 
 .pub-venue .venue-badge + .venue-badge { margin-left: 4px; }
 .pub-venue .venue-line { display: block; margin-top: 4px; }
